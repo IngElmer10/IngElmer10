@@ -1,6 +1,6 @@
 # Hi there, I'm Elmer Fuentes 👋
 
-**Systems Engineering | Data Analytics & BI | IT Infrastructure | IT Project Management**
+**Systems Engineering | IT Analyst | Data Analytics & BI | IT Project Management**
 
 📍 Santa Cruz, Bolivia
 
