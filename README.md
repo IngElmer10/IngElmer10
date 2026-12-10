@@ -4,6 +4,8 @@
 
 📍 Santa Cruz, Bolivia
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fuenteselmer/)
+
 ## About me
 
 Systems Engineering graduate candidate with practical experience in IT support, enterprise infrastructure and academic software projects.
