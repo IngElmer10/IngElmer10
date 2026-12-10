@@ -41,7 +41,7 @@ Currently pursuing a diploma in Cloud Infrastructure & DevSecOps while strengthe
 | Project | Description | Technologies |
 | --- | --- | --- |
 | [AWS Enterprise Network Design](https://github.com/IngElmer10/aws-enterprise-network-design) | Academic case study of enterprise cloud networking and security architecture. | AWS, VPC, VPN |
-| [TenantForge](https://github.com/IngElmer10/tenantforge-cloud-platform) | Academic platform for institution-specific cloud deployments and infrastructure automation. | AWS, Terraform, CloudFormation |
+| [TenantForge](https://github.com/IngElmer10/tenantforge-cloud-platform) | Personal academic prototype exploring institution-specific cloud deployments and infrastructure automation; not the final group submission. | AWS, Terraform, CloudFormation |
 | [Attendance Management System](https://github.com/IngElmer10/attendance-management-system) | Academic attendance, Excel imports and historical records management. | Next.js, NestJS, PostgreSQL |
 | PlaniCash — [Backend](https://github.com/IngElmer10/planicash-api) · [Mobile](https://github.com/IngElmer10/planicash-mobile) · [Website](https://github.com/IngElmer10/planicash-web) | Collaborative academic project for personal finance management. | NestJS, Flutter, Angular, PostgreSQL |
 
